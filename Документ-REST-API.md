@@ -1,0 +1,1 @@
+[документ REST API в формате Swagger]
