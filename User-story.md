@@ -1,0 +1,1 @@
+[требования в формате user story + Non-Functional Requirements или Functional / Non-Functional Requirements]
