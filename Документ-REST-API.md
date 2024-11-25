@@ -1,5 +1,6 @@
 Документ доступен при запущенном приложении по ссылке http://localhost:8080/v3/api-docs
 
+```
 {
   "openapi": "3.0.1",
   "servers": [
@@ -21,10 +22,7 @@
             "content": {
               "*/*": {
                 "schema": {
-                  "type": "array",
-                  "items": {
-                    "$ref": "#/components/schemas/Rule"
-                  }
+                  "$ref": "#/components/schemas/RuleResponse"
                 }
               }
             }
@@ -40,7 +38,7 @@
           "content": {
             "application/json": {
               "schema": {
-                "$ref": "#/components/schemas/Rule"
+                "$ref": "#/components/schemas/RuleDto"
               }
             }
           },
@@ -56,6 +54,19 @@
                 }
               }
             }
+          }
+        }
+      }
+    },
+    "/management/clear-caches": {
+      "post": {
+        "tags": [
+          "management-controller"
+        ],
+        "operationId": "clearCaches",
+        "responses": {
+          "200": {
+            "description": "OK"
           }
         }
       }
@@ -104,6 +115,26 @@
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/RecommendationDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/management/info": {
+      "get": {
+        "tags": [
+          "management-controller"
+        ],
+        "operationId": "getServiceInfo",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/BuildInfo"
                 }
               }
             }
@@ -162,6 +193,30 @@
           }
         }
       },
+      "RuleDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "productName": {
+            "type": "string"
+          },
+          "productId": {
+            "type": "string"
+          },
+          "productText": {
+            "type": "string"
+          },
+          "query": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Query"
+            }
+          }
+        }
+      },
       "Rule": {
         "type": "object",
         "properties": {
@@ -202,6 +257,17 @@
           },
           "rule": {
             "$ref": "#/components/schemas/Rule"
+          }
+        }
+      },
+      "RuleResponse": {
+        "type": "object",
+        "properties": {
+          "data": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/RuleDto"
+            }
           }
         }
       },
@@ -258,7 +324,19 @@
             }
           }
         }
+      },
+      "BuildInfo": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "version": {
+            "type": "string"
+          }
+        }
       }
     }
   }
 }
+```
