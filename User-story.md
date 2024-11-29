@@ -148,7 +148,7 @@
 ```json
 POST /rule
 {
-    "product_name": "Простой кредит",
+    "product_name": "<имя продукта>",
     "product_id": "ab138afb-f3ba-4a93-b74f-0fcee86d447f",
     "product_text": "<текст рекомендации>",
     "rule": [
@@ -176,7 +176,7 @@ POST /rule
 200 OK
 {
     "id": "<некий сгенерированный id>",
-    "product_name": "Простой кредит",
+    "product_name": "<имя продукта>",
     "product_id": "ab138afb-f3ba-4a93-b74f-0fcee86d447f",
     "product_text": "<текст рекомендации>",
     "rule": [
@@ -213,7 +213,7 @@ GET /rule
     "data": [
         {
             "id": "<некий сгенерированный id>",
-            "product_name": "Простой кредит",
+            "product_name": "<имя продукта>",
             "product_id": "ab138afb-f3ba-4a93-b74f-0fcee86d447f",
             "product_text": "<текст рекомендации>",
             "rule": [
