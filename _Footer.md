@@ -1,4 +1,1 @@
-<div align=center>
-
-[**<< Вернуться к проекту**](https://github.com/sergeywhite86/team_work) | [< Главная Wiki](https://github.com/sergeywhite86/team_work/wiki)
-</div>
+![](https://i.ibb.co/y8B4RSr/exported-from-idea-drawio.png)
