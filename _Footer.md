@@ -1,1 +1,1 @@
-![](https://i.ibb.co/y8B4RSr/exported-from-idea-drawio.png)
+![](https://psv4.userapi.com/s/v1/d/R1_hgd5yKxevxKvTc7k6rvIlT9z4LYpxcvmIQz-emuA_78imwI8AgJdJc_CRNNSkB7-m91iNTNGLAR5mZ42HJNOAEta8L2pyIgJYDp3-AibxHs6YWGNg1A/exported_from_idea_drawio.png)
